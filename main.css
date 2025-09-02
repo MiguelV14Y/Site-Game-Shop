@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    padding: 16px 0;
+    background-color: darkslategrey;
+    color: red;
+}
+
+
+
+header nav li a{
+    color: red;
+    text-decoration: none;
+}
+
+header nav li{
+    display: inline;
+    margin-left:16px;
+    font-size: 20px;
+}
+
+ section .container{
+    max-width: 140;
+    width:100%;
+     margin: 0 auto;
+}
+
+header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brands-list img{
+    height: 24px;
+}
+
+section .container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.brands-list{
+    list-style: none;
+}
+
+section{
+    padding: 24px 0;
+}
+
+section h2{
+    margin-bottom: 24px ;
+}
+
+ul li{
+    padding: 20px;
+}
+
+section p{
+    margin-bottom: 8px;
+}
+
+.store-front{
+    margin-right: 32px;
+}
+
+header,
+section h2,
+section h3,
+form button{
+    font-family:'Bungee',cursive;
+    font-weight:normal;
+    color:red;
+}
+
+body,
+section div,
+input,
+textarea{
+    font-family: 'Roboto',sans-serif;
+}
+
+section h1,
+section h2{
+    padding: 24px
+}
+
+header h1{
+    font-weight: normal;
+}
+
+.SocialLinks img{
+    height: 24px
+}
+
+form input,
+form textarea,
+form button {
+    display: block;
+    width: 320px;
+    margin-bottom: 8px;
+    padding: 8px;
+}
+
+form textarea{
+    resize: none;
+}
+
+.SocialLinks li{
+    display: inline;
+}
+
+.SocialLinks li a{
+    text-decoration: unset;
+}
+
+form button{
+    background-color: red;
+    color: white;
+}
+
+form button:hover{
+    background-color: rgb(146, 0, 0);
+}
